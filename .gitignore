@@ -1,0 +1,56 @@
+# .gitignore – wyklucza z repozytorium GitHub archiwa, zdjęcia i duże dane
+# (pliki zostają na dysku, tylko git ich nie wysyła)
+
+# Archiwa
+*.zip
+*.ZIP
+*.rar
+*.7z
+*.tar
+*.gz
+*.tgz
+*.bz2
+*.xz
+
+# Zdjęcia i grafiki (także wielkie litery)
+*.jpg
+*.JPG
+*.jpeg
+*.JPEG
+*.png
+*.PNG
+*.gif
+*.GIF
+*.bmp
+*.BMP
+*.tif
+*.tiff
+*.TIF
+*.TIFF
+*.webp
+*.WEBP
+*.heic
+*.HEIC
+
+# Wideo
+*.mp4
+*.MP4
+*.avi
+*.mov
+*.MOV
+*.mkv
+
+# Duże dane i cache (m.in. cache etykiet YOLO)
+*.npz
+*.npy
+*.cache
+
+# Pliki systemowe i tymczasowe
+desktop.ini
+Thumbs.db
+.ipynb_checkpoints/
+__pycache__/
+
+# Modele .pt (wszystkie < 100 MB) zostają w repozytorium.
+# Aby je wykluczyć, odkomentuj poniższą linię (albo użyj Git LFS):
+# *.pt
